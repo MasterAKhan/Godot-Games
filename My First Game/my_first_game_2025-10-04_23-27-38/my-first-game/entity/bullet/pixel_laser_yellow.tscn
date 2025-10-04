@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://bm6crulpgisan"]
+
+[ext_resource type="Texture2D" uid="uid://cq54d2vav67cc" path="res://spacepixels-0.1.0/pixel_laser_yellow.png" id="1_ve5an"]
+[ext_resource type="Script" uid="uid://1t18ds1t0bdo" path="res://entity/bullet/pixel_laser_yellow.gd" id="1_wwc2y"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ve5an"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_wwc2y")
+
+[node name="bullet" type="Sprite2D" parent="."]
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("1_ve5an")
+
+[node name="bullet_area" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="bullet_area"]
+scale = Vector2(0.163816, 0.609072)
+shape = SubResource("RectangleShape2D_ve5an")

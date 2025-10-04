@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://b82blehg0blwh"]
+
+[ext_resource type="Texture2D" uid="uid://chmutd5hoxwpj" path="res://spacepixels-0.1.0/pixel_ship_blue.png" id="1_780bu"]
+[ext_resource type="Script" uid="uid://dgjk772fcuv7g" path="res://entity/hero/pixel_ship_blue.gd" id="2_tnbe0"]
+
+[node name="hero" type="Node2D"]
+
+[node name="PixelShipBlue" type="Sprite2D" parent="."]
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("1_780bu")
+script = ExtResource("2_tnbe0")
