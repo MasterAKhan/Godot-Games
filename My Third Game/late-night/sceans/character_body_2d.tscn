@@ -1,0 +1,101 @@
+[gd_scene load_steps=14 format=3 uid="uid://d4irsarkpqlly"]
+
+[ext_resource type="Texture2D" uid="uid://dbsuyilvxytk6" path="res://Assets/sprites/enemy1.png" id="1_hrjc1"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0cmuh"]
+atlas = ExtResource("1_hrjc1")
+region = Rect2(0, 32, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lnraf"]
+atlas = ExtResource("1_hrjc1")
+region = Rect2(48, 32, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_482m8"]
+atlas = ExtResource("1_hrjc1")
+region = Rect2(96, 32, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wwyni"]
+atlas = ExtResource("1_hrjc1")
+region = Rect2(144, 32, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hx566"]
+atlas = ExtResource("1_hrjc1")
+region = Rect2(192, 32, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8r0kk"]
+atlas = ExtResource("1_hrjc1")
+region = Rect2(0, 0, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ycpch"]
+atlas = ExtResource("1_hrjc1")
+region = Rect2(48, 0, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_symde"]
+atlas = ExtResource("1_hrjc1")
+region = Rect2(96, 0, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nfq05"]
+atlas = ExtResource("1_hrjc1")
+region = Rect2(144, 0, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6x8q0"]
+atlas = ExtResource("1_hrjc1")
+region = Rect2(192, 0, 48, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_meoyg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0cmuh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lnraf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_482m8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wwyni")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hx566")
+}],
+"loop": true,
+"name": &"attack",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8r0kk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ycpch")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_symde")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nfq05")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6x8q0")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_4fr5m"]
+height = 20.0
+
+[node name="enemy" type="CharacterBody2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_meoyg")
+animation = &"walk"
+autoplay = "walk"
+frame_progress = 0.3444553
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(6, 4)
+shape = SubResource("CapsuleShape2D_4fr5m")

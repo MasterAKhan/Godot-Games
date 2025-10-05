@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://3dhvi7nnrbhd"]
+
+[ext_resource type="Texture2D" uid="uid://dbsuyilvxytk6" path="res://Assets/sprites/enemy1.png" id="1_e8ug8"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1an5r"]
+radius = 4.0
+
+[node name="bullet" type="Area2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_e8ug8")
+region_enabled = true
+region_rect = Rect2(284.8789, 72.71166, 30.704407, 29.288338)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(2, 0)
+shape = SubResource("CircleShape2D_1an5r")

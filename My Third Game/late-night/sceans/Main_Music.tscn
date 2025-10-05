@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://4a1dkl7orxjw"]
+
+[ext_resource type="AudioStream" uid="uid://b5hy3su31ycl2" path="res://Assets/sfx/music/retro-arcade-game-music-396890.mp3" id="1_5q7fe"]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D"]
+stream = ExtResource("1_5q7fe")
+autoplay = true
+bus = &"Main music"

@@ -1,0 +1,32 @@
+[gd_scene load_steps=4 format=3 uid="uid://r6dglyaocxtv"]
+
+[ext_resource type="Script" uid="uid://st82rksa8rra" path="res://scripts/credits.gd" id="1_56rsw"]
+[ext_resource type="FontFile" uid="uid://ydi1jfl7hyfg" path="res://Assets/fonts/ThaleahFat.ttf" id="2_56rsw"]
+[ext_resource type="Texture2D" uid="uid://bmgmca82oxcu4" path="res://Assets/BG/Background_ingame.png" id="2_hvo2h"]
+
+[node name="credits" type="Node2D"]
+script = ExtResource("1_56rsw")
+
+[node name="BackgroundIngame" type="Sprite2D" parent="."]
+position = Vector2(319, 183)
+texture = ExtResource("2_hvo2h")
+
+[node name="Label" type="Label" parent="."]
+offset_left = 101.0
+offset_top = 75.0
+offset_right = 700.0
+offset_bottom = 127.0
+theme_override_fonts/font = ExtResource("2_56rsw")
+theme_override_font_sizes/font_size = 32
+text = "Assets used are License CC0 and CC 4.0"
+
+[node name="Button" type="Button" parent="."]
+offset_left = 127.0
+offset_top = 343.0
+offset_right = 304.0
+offset_bottom = 426.0
+theme_override_fonts/font = ExtResource("2_56rsw")
+theme_override_font_sizes/font_size = 64
+text = "Back"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

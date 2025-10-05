@@ -1,0 +1,52 @@
+[gd_scene load_steps=4 format=3 uid="uid://g4lawbfnbmfh"]
+
+[ext_resource type="Texture2D" uid="uid://bmgmca82oxcu4" path="res://Assets/BG/Background_ingame.png" id="1_38ixa"]
+[ext_resource type="Script" uid="uid://c7dimkiuo2ucw" path="res://scripts/menu.gd" id="1_ywmj1"]
+[ext_resource type="FontFile" uid="uid://ydi1jfl7hyfg" path="res://Assets/fonts/ThaleahFat.ttf" id="2_uw7oh"]
+
+[node name="Menu" type="Node2D"]
+script = ExtResource("1_ywmj1")
+
+[node name="BackgroundIngame" type="Sprite2D" parent="."]
+position = Vector2(413, 357)
+texture = ExtResource("1_38ixa")
+
+[node name="Label" type="Label" parent="."]
+offset_left = 112.0
+offset_top = 44.0
+offset_right = 561.0
+offset_bottom = 162.0
+theme_override_fonts/font = ExtResource("2_uw7oh")
+theme_override_font_sizes/font_size = 128
+text = "Welcome"
+
+[node name="Play" type="Button" parent="."]
+offset_left = 112.0
+offset_top = 206.0
+offset_right = 279.0
+offset_bottom = 273.0
+theme_override_fonts/font = ExtResource("2_uw7oh")
+theme_override_font_sizes/font_size = 64
+text = "Play"
+
+[node name="credits button" type="Button" parent="."]
+offset_left = 112.0
+offset_top = 289.0
+offset_right = 341.0
+offset_bottom = 356.0
+theme_override_fonts/font = ExtResource("2_uw7oh")
+theme_override_font_sizes/font_size = 64
+text = "Credits"
+
+[node name="quit" type="Button" parent="."]
+offset_left = 112.0
+offset_top = 377.0
+offset_right = 280.0
+offset_bottom = 444.0
+theme_override_fonts/font = ExtResource("2_uw7oh")
+theme_override_font_sizes/font_size = 64
+text = "quit"
+
+[connection signal="pressed" from="Play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="credits button" to="." method="_on_credits_button_pressed"]
+[connection signal="pressed" from="quit" to="." method="_on_quit_pressed"]
